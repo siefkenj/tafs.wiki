@@ -6,7 +6,7 @@ This file outlines the request details for our API.
 Parameters | Description
 ------|------------
 what* | `ENUM[ user_info, questions, surveys, course_pairings, tas, survey_results]`<br /> The type of data requested .
-user_id* | `string` <br />user_id of the user requesting the data.
+user_id* | (`string` \| `string1`,`string2` ) <br />user_id of the user requesting the data.
 term | (`"all"` (default) \| `string` \| `string1`,`string1`,...)<br />Narrow the results to a specific term. `string` should be of the format `YYYYMM` where `MM` is `01` for winter term, `09` for fall term, `05` for summer term 1 and `07` for summer term 2.
 course_code | (`string` \| `string1`,`string1`,...)<br />The course code.
 target_ta | `string` <br /> user_id of the TA.
@@ -89,5 +89,6 @@ Returns an unordered list of questions and survey package.
 
 #### Ways to call:
   * `get_info.php?what=user_info&user_id=<user_id>`
+  * `get_info.php?what=user_info&user_id=<list of user_id>`
 
 Returns name, photo and UTORid (user_id).
