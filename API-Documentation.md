@@ -14,6 +14,7 @@ columns | `ENUM[ instructors, tas, sections ]` <br /> Specify the type of column
 department | `string` <br /> Department code.
 section | `string` <br /> section_id of the requested section.
 surveys | `string1`,`string2`,... <br /> List of survey ids.
+include_photo | `bool` (default = `false`) <br /> Include photo with user information 
 
 required for every request*
 
@@ -88,7 +89,7 @@ Returns an unordered list of questions and survey package.
 ***
 
 #### Ways to call:
-  * `get_info.php?what=user_info&user_id=<user_id>`
-  * `get_info.php?what=user_info&user_id=<list of user_id>`
+  * `get_info.php?what=user_info&user_id=<user_id>&include_photo=<bool>`
+  * `get_info.php?what=user_info&user_id=<list of user_id>&include_photo=<bool>`
 
 Returns name, photo and UTORid (user_id).
