@@ -13,6 +13,7 @@ target_ta | `string` <br /> user_id of the TA.
 columns | `ENUM[ instructors, tas, sections ]` <br /> Specify the type of columns for spreadsheet.
 department | `string` <br /> Department code.
 section | `string` <br /> section_id of the requested section.
+surveys | `string1`,`string2`,... <br /> List of survey ids.
 
 required for every request*
 
@@ -54,7 +55,7 @@ Returns a list of TAs. If term is not provided, TAs for all terms are returned. 
 
 #### Ways to call:
 
-  * `get_info.php?what=survey_resultss&user_id=<user_id>&term=<term>&target_ta=<user_id>&course=<course_code>`
+  * `get_info.php?what=survey_results&user_id=<user_id>&term=<term>&target_ta=<user_id>&course=<course_code>&surveys=<survey id list>`
 
 _term and course are optional._
 
