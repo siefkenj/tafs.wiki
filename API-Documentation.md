@@ -1,0 +1,62 @@
+This file outlines the request details for our API.
+
+# GET
+
+## Parameters for Requests
+Field | Description
+------|------------
+**what** | ENUM[ user_info, questions, surveys, course_pairings, tas, survey_results]<br /> The type of data requested .
+**user_id** | user_id of the user requesting the data.
+term | Show results for specified term.
+course_code | The course code.
+target_ta | user_id of the TA.
+columns | ENUM[ instructors, tas, sections ] <br /> Specify the type of columns for spreadsheet.
+department | Department code.
+section | section_id of the requested section.
+
+**required for every request**
+
+# URL and Return Values
+
+## Courses and Sections
+#### get_info.php?what=course_pairings&user_id=admin123&column=tas&term=201801
+**column and term parameters are optional**
+
+Returns data to populate spreadsheet component. If term is not specified, all terms will be returned. If column is not provided and user is of type Admin, default columns will be instructors.
+
+Data returned will be an unordered list of (course, instructor), (course, TA) or (TA, section) pairs.
+
+## Survey Results
+### Getting List of TAs
+
+***
+
+#### get_info.php?what=survey_results&user_id=admin123&term=201801&course=mat135
+**term and course are optional** 
+
+Returns a list of TAs. If term is not provided, TAs for all terms are returned. If course is not provided, TAs for all courses are returned.
+
+### Getting Survey Results
+
+***
+
+#### get_info.php?what=surveys&user_id=admin123&term=201801&target_ta=john123&course=mat135
+**term and course are optional**
+
+**Note: if user is of type TA, then target_ta can be excluded.**
+
+Returns surveys and results corresponding to TA
+
+## Surveys
+### Select Survey Questions
+
+***
+
+#### get_info.php?what=questions&user_id=optional123
+**Although user_id is not required, it is kept for consistency**
+
+Returns an unordered list of questions.
+
+## Settings
+#### get_info.php?what=user_info&user_id=ta123
+Returns name, photo and UTORid (user_id).
