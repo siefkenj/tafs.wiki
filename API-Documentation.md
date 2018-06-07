@@ -5,10 +5,10 @@ This file outlines the request details for our API.
 ## Parameters for Requests
 Field | Description
 ------|------------
-**what** | ENUM[ user_info, questions, surveys, course_pairings, tas, survey_results]<br /> The type of data requested .
-**user_id** | user_id of the user requesting the data.
-term | Show results for specified term.
-course_code | The course code.
+**what** | `ENUM[ user_info, questions, surveys, course_pairings, tas, survey_results]`<br /> The type of data requested .
+**user_id** | `string` <br />user_id of the user requesting the data.
+term | (`"all"` (default) \| `string` \| `string1`,`string1`,...)<br />Narrow the results to a specific term. `string` should be of the format `YYYYMM` where `MM` is `01` for winter term, `09` for fall term, `05` for summer term 1 and `07` for summer term 2.
+course_code | (`string` \| `string1`,`string1`,...)<br />The course code.
 target_ta | user_id of the TA.
 columns | ENUM[ instructors, tas, sections ] <br /> Specify the type of columns for spreadsheet.
 department | Department code.
@@ -19,8 +19,12 @@ section | section_id of the requested section.
 # URL and Return Values
 
 ## Courses and Sections
-#### get_info.php?what=course_pairings&user_id=admin123&column=tas&term=201801
-**column and term parameters are optional**
+#### Ways to call:
+
+  * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=tas`
+  * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=instructors`
+
+*column and term parameters are optional*
 
 Returns data to populate spreadsheet component. If term is not specified, all terms will be returned. If column is not provided and user is of type Admin, default columns will be instructors.
 
