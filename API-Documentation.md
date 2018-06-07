@@ -3,28 +3,33 @@ This file outlines the request details for our API.
 # GET
 
 ## Parameters for Requests
-Field | Description
+Parameters | Description
 ------|------------
-**what** | `ENUM[ user_info, questions, surveys, course_pairings, tas, survey_results]`<br /> The type of data requested .
-**user_id** | `string` <br />user_id of the user requesting the data.
+what* | `ENUM[ user_info, questions, surveys, course_pairings, tas, survey_results]`<br /> The type of data requested .
+user_id* | `string` <br />user_id of the user requesting the data.
 term | (`"all"` (default) \| `string` \| `string1`,`string1`,...)<br />Narrow the results to a specific term. `string` should be of the format `YYYYMM` where `MM` is `01` for winter term, `09` for fall term, `05` for summer term 1 and `07` for summer term 2.
 course_code | (`string` \| `string1`,`string1`,...)<br />The course code.
-target_ta | user_id of the TA.
-columns | ENUM[ instructors, tas, sections ] <br /> Specify the type of columns for spreadsheet.
-department | Department code.
-section | section_id of the requested section.
+target_ta | `string` <br /> user_id of the TA.
+columns | `ENUM[ instructors, tas, sections ]` <br /> Specify the type of columns for spreadsheet.
+department | `string` <br /> Department code.
+section | `string` <br /> section_id of the requested section.
 
-**required for every request**
+required for every request*
 
 # URL and Return Values
 
 ## Courses and Sections
+### Get Data to Populate Spreadsheet
+
+***
+
 #### Ways to call:
 
   * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=tas`
   * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=instructors`
+  * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=sections`
 
-*column and term parameters are optional*
+*column and term parameters are optional.*
 
 Returns data to populate spreadsheet component. If term is not specified, all terms will be returned. If column is not provided and user is of type Admin, default columns will be instructors.
 
@@ -35,8 +40,11 @@ Data returned will be an unordered list of (course, instructor), (course, TA) or
 
 ***
 
-#### get_info.php?what=survey_results&user_id=admin123&term=201801&course=mat135
-**term and course are optional** 
+#### Ways to call:
+
+  * `get_info.php?what=survey_results&user_id=<user_id>&term=<term>&course=<course_code>`
+
+_term and course are optional._
 
 Returns a list of TAs. If term is not provided, TAs for all terms are returned. If course is not provided, TAs for all courses are returned.
 
@@ -44,23 +52,41 @@ Returns a list of TAs. If term is not provided, TAs for all terms are returned. 
 
 ***
 
-#### get_info.php?what=surveys&user_id=admin123&term=201801&target_ta=john123&course=mat135
-**term and course are optional**
+#### Ways to call:
 
-**Note: if user is of type TA, then target_ta can be excluded.**
+  * `get_info.php?what=survey_resultss&user_id=<user_id>&term=<term>&target_ta=<user_id>&course=<course_code>`
+
+_term and course are optional._
+
+_Note: if user is of type TA, then target_ta can be excluded._
 
 Returns surveys and results corresponding to TA
 
 ## Surveys
-### Select Survey Questions
+### Select Survey
 
 ***
 
-#### get_info.php?what=questions&user_id=optional123
-**Although user_id is not required, it is kept for consistency**
+#### Ways to call:
+  * `get_info.php?what=survey&user_id=<user_id>`
 
-Returns an unordered list of questions.
+Returns an unordered list of surveys.
+
+### Change Survey Questions
+
+***
+
+#### Ways to call:
+  * `get_info.php?what=survey&user_id=<user_id>&survey=<survey_id>`
+
+Returns an unordered list of questions and survey package.
 
 ## Settings
-#### get_info.php?what=user_info&user_id=ta123
+### Getting User Data
+
+***
+
+#### Ways to call:
+  * `get_info.php?what=user_info&user_id=<user_id>`
+
 Returns name, photo and UTORid (user_id).
