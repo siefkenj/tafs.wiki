@@ -38,15 +38,15 @@ Returns data to populate spreadsheet component. If term is not specified, all te
 Data returned will be an unordered list of (course, instructor), (course, TA) or (TA, section) pairs.
 
 ## Survey Results
-### Getting List of TAs
+### Getting a List of TAs
 
 ***
 
 #### Ways to call:
 
-  * `get_info.php?what=survey_results&user_id=<user_id>&term=<term>&course=<course_code>`
+  * `get_info.php?what=tas&user_id=<user_id>&term=<term>&course=<course_code>`
 
-_term and course are optional._
+**term and course are optional.**
 
 Returns a list of TAs. If term is not provided, TAs for all terms are returned. If course is not provided, TAs for all courses are returned.
 
