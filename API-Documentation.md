@@ -79,9 +79,9 @@ Returns an unordered list of surveys.
 ***
 
 #### Ways to call:
-  * `get_info.php?what=survey&user_id=<user_id>&survey=<survey_id>&term=<term>&department=<department_name>&course=<course_code>&section=<section_id>`
+  * `get_info.php?what=survey&user_id=<user_id>&survey=<survey_id>&term=<term>&department=<department_name>&course=<course_code>`
 
-_department is optional is course is provided, course is optional if section is provided_
+_department is optional is course is provided_
 Returns an unordered list of questions and survey package.
 
 ## Settings
