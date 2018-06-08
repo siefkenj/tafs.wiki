@@ -15,7 +15,6 @@ department | `string` <br /> Department code.
 section | `string` <br /> section_id of the requested section.
 surveys | `string1`,`string2`,... <br /> List of survey ids.
 include_photo | `bool` (default = `false`) <br /> Include photo with user information 
-target_surveys | `ENUM[ department, course, sections ]` <br /> Specify the targeted type of survey to be returned.
 
 required for every request*
 
@@ -80,9 +79,9 @@ Returns an unordered list of surveys.
 ***
 
 #### Ways to call:
-  * `get_info.php?what=survey&user_id=<user_id>&survey=<survey_id>&term=<term>&target_surveys=<target_survey>`
+  * `get_info.php?what=survey&user_id=<user_id>&survey=<survey_id>&term=<term>&department=<department_name>&course=<course_code>&section=<section_id>`
 
-
+_department is optional is course is provided, course is optional if section is provided_
 Returns an unordered list of questions and survey package.
 
 ## Settings
