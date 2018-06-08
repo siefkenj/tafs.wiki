@@ -71,7 +71,7 @@ Returns surveys and results corresponding to TA
 ***
 
 #### Ways to call:
-  * `get_info.php?what=survey&user_id=<user_id>&term=<term>&target_surveys<target_survey>`
+  * `get_info.php?what=survey&user_id=<user_id>&term=<term>&target_surveys=<target_survey>`
 
 Returns an unordered list of surveys.
 
@@ -80,7 +80,7 @@ Returns an unordered list of surveys.
 ***
 
 #### Ways to call:
-  * `get_info.php?what=survey&user_id=<user_id>&survey=<survey_id>&term=<term>&target_surveys<target_survey>`
+  * `get_info.php?what=survey&user_id=<user_id>&survey=<survey_id>&term=<term>&target_surveys=<target_survey>`
 
 
 Returns an unordered list of questions and survey package.
