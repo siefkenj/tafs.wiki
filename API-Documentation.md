@@ -31,7 +31,7 @@ required for every request*
   * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=instructors`
   * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=sections`
 
-*column and term parameters are optional.*
+*term parameter is optional.*
 
 Returns data to populate spreadsheet component. If term is not specified, all terms will be returned. If column is not provided and user is of type Admin, default columns will be instructors.
 
