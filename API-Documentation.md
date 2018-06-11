@@ -44,7 +44,7 @@ Data returned will be an unordered list of (course, instructor), (course, TA) or
 
 #### Ways to call:
 
-  * `get_info.php?what=tas&user_id=<user_id>&term=<term>&course=<course_code>`
+  * `get_info.php?what=tas&user_id=<user_id>&term=<term>&course_code=<course_code>`
 
 **term and course are optional.**
 
