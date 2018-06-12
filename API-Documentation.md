@@ -72,7 +72,8 @@ Returns surveys and results corresponding to TA
 #### Ways to call:
   * `get_info.php?what=survey&user_id=<user_id>&term=<term>`
 
-term is optional.
+_term is optional._
+
 Returns an unordered list of surveys.
 
 ### Change Survey Questions
@@ -82,7 +83,6 @@ Returns an unordered list of surveys.
 #### Ways to call:
   * `get_info.php?what=survey&user_id=<user_id>&survey=<survey_id>
 
-_department is optional if course is provided, course is optional if section_
 Returns an unordered list of questions and survey package.
 
 ## Settings
