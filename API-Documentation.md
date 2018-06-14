@@ -121,4 +121,4 @@ content-type: application/json <br/> survey_id:int <br/> {survey_open:datetime, 
 
 provide in the request | expect to get back from the response
 --------------------| -------------------
-content-type: application/json <br/> user_id:string <br/> {name:string, photo:string} | status: 200
+content-type: application/json <br/>  { user_id:string, name:string, photo:string} | status: 200
