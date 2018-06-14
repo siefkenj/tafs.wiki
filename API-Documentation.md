@@ -129,14 +129,25 @@ content-type: application/json <br/>  { user_id:string, name:string, photo:strin
 ***
 ### Update the profs for one course
 
+provide in the request | expect to get back from the response
+----------------------- | -------------------
 *** 
 ### Update the tas for one section
+
+provide in the request | expect to get back from the response
+----------------------- | -------------------
 
 ## Courses/Sections
 ***
 ### Update courses for one term
 
+provide in the request | expect to get back from the response
+----------------------- | -------------------
+
 ***
 ### Update sections for one course
+
+provide in the request | expect to get back from the response
+----------------------- | -------------------
 
 ***
