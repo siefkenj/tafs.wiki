@@ -105,4 +105,5 @@ Returns name, photo and UTORid (user_id).
 
 provide in the request | expect to get back from the response
 ------------------- | ------------------
-content-type: application/json | success
+content-type: application/json
+{[{question_id:int, content: string, question_type:string, position:int, locked: boolean}]} | status:200
