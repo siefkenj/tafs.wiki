@@ -105,5 +105,7 @@ Returns name, photo and UTORid (user_id).
 
 provide in the request | expect to get back from the response
 ------------------- | ------------------
-content-type: application/json
-{[{question_id:int, content: string, question_type:string, position:int, locked: boolean}, {}, ...]} | status:200
+content-type: application/json <br/> {[{question_id:int, content: string, question_type:string, position:int, locked: boolean}, {}, ...]} | status:200
+
+
+### Post the start and end time setting for one survey
