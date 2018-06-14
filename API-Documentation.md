@@ -21,7 +21,7 @@ required for every request*
 # URL and Return Values
 
 ## Courses and Sections
-### Get Data to Populate Spreadsheet
+### Get Course, Section and TA Data
 
 ***
 
