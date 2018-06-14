@@ -113,3 +113,12 @@ content-type: application/json <br/> survey_id:int <br/>{[{question_id:int, cont
 provide in the request | expect to get back from the response
 ------------------- | -------------------
 content-type: application/json <br/> survey_id:int <br/> {survey_open:datetime, survey_close:datetime} | status: 200
+
+## User-Setting
+
+
+### Update a particular user info
+
+provide in the request | expect to get back from the response
+--------------------| -------------------
+content-type: application/json <br/> user_id:string <br/> {name:string, photo:string} | status: 200
