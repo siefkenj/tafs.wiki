@@ -107,6 +107,8 @@ provide in the request | expect to get back from the response
 ------------------- | ------------------
 content-type: application/json <br/> survey_id:int <br/>{[{question_id:int, content: string, question_type:string, position:int, locked: boolean}, {}, ...]} | status:200
 
+***
+
 ### Post the start and end time setting for one survey
 
 provide in the request | expect to get back from the response
