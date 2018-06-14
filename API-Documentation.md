@@ -124,7 +124,7 @@ provide in the request | expect to get back from the response
 --------------------| -------------------
 content-type: application/json <br/>  { user_id:string, name:string, photo:string} &ensp;&ensp;| status: 200
 
-## User Association
+## User Association (In Progress)
 
 ***
 ### Update the profs for one course
@@ -137,7 +137,7 @@ content-type: application/json <br/>  { user_id:string, name:string, photo:strin
 &ensp; provide in the request &ensp; | expect to get back from the response
 ----------------------- | -------------------
 
-## Courses/Sections
+## Courses/Sections (In Progress)
 ***
 ### Update courses for one term
 
@@ -145,7 +145,7 @@ content-type: application/json <br/>  { user_id:string, name:string, photo:strin
 ----------------------- | -------------------
 
 ***
-### Update sections for one course
+### Update sections for one course 
 
 &ensp; provide in the request &ensp; | expect to get back from the response
 ----------------------- | -------------------
