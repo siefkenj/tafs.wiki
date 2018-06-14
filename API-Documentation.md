@@ -126,5 +126,17 @@ content-type: application/json <br/>  { user_id:string, name:string, photo:strin
 
 ## User Association
 
+***
+### Update the profs for one course
+
+*** 
+### Update the tas for one section
 
 ## Courses/Sections
+***
+### Update courses for one term
+
+***
+### Update sections for one course
+
+***
