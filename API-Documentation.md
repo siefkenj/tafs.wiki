@@ -115,7 +115,7 @@ provide in the request | expect to get back from the response
 ------------------- | -------------------
 content-type: application/json <br/> survey_id:int <br/> {survey_open:datetime, survey_close:datetime} &ensp;| status: 200
 
-## User-setting
+## User Setting
 
 ***
 ### Update a particular user info
