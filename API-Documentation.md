@@ -95,3 +95,12 @@ Returns an unordered list of questions and survey package.
   * `get_info.php?what=user_info&user_id=<list of user_id>&include_photo=<bool>`
 
 Returns name, photo and UTORid (user_id).
+
+
+# POST
+
+## Surveys
+
+### Post the question choices for one survey
+
+provide in the request | expect to get back from the response
