@@ -10,7 +10,7 @@ user_id* | (`string` \| `string1`,`string2`,... ) <br />user_id of the user requ
 term | (`"all"` (default) \| `string` \| `string1`,`string1`,...)<br />Narrow the results to a specific term. `string` should be of the format `YYYYMM` where `MM` is `01` for winter term, `09` for fall term, `05` for summer term 1 and `07` for summer term 2.
 course_code | (`string` \| `string1`,`string1`,...)<br />The course code.
 target_ta | `string` <br /> user_id of the TA.
-columns | `ENUM[ instructors, tas, sections ]` <br /> Specify the type of columns for spreadsheet.
+columns | `ENUM[ is_instructor, is_ta, is_section]` <br /> Specify the type of columns for spreadsheet.
 department | `string` <br /> Department code.
 section | `string` <br /> section_id of the requested section.
 surveys | `string1`,`string2`,... <br /> List of survey ids.
@@ -27,9 +27,9 @@ required for every request*
 
 #### Ways to call:
 
-  * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=tas`
-  * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=instructors`
-  * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=sections`
+  * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=is_ta`
+  * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=is_instructor`
+  * `get_info.php?what=course_pairings&user_id=<user_id>&term=<term>&column=is_section`
 
 *term parameter is optional.*
 
