@@ -123,6 +123,8 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 #### The url of the request:
   * `post_info.php?what=user_info&user_id:<user_id>`
 
+### The body of the request:
+
 provide in the request | expect to get back from the response
 --------------------| -------------------
 content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&emsp;&emsp;name:string, <br/>&emsp;&emsp;photo:string<br/>} &emsp;&emsp;| status: 200
