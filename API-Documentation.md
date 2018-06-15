@@ -1,6 +1,7 @@
 This file outlines the request details for our API.
 
 * <a href="#get">'get' request for the API</a>
+** <a href="#get">parameters for the request</a>
 * <a href="#post">'post' request for the API</a>
 
 <h1 id="get">GET</h1>
