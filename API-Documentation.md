@@ -113,7 +113,7 @@ content-type: application/json <br/> survey_id:int <br/>{[{question_id:int, cont
 
 provide in the request | expect to get back from the response
 ------------------- | -------------------
-content-type: application/json <br/> {<br/>&ensp;&ensp;survey_id:int, <br/>&ensp;&ensp;survey_open:datetime, <br/>&ensp;&ensp;survey_close:datetime <br/>} &ensp;| status: 200
+content-type: application/json&ensp;&ensp;&ensp;&ensp; <br/> {<br/>&ensp;&ensp;survey_id:int, <br/>&ensp;&ensp;survey_open:datetime, <br/>&ensp;&ensp;survey_close:datetime <br/>} &ensp;| status: 200
 
 ## User Setting
 
