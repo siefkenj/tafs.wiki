@@ -105,7 +105,7 @@ Returns name, photo and UTORid (user_id).
 
 provide in the request | expect to get back from the response
 ------------------- | ------------------
-content-type: application/json  &ensp;&ensp;&ensp;&ensp; &ensp;&ensp;&ensp;&ensp;<br/>{ <br/>&ensp;&ensp; survey_id:int, <br/>&ensp;&ensp; question_array: [<br/>&ensp;&ensp;&ensp;&ensp;{question_id:int, content: string, question_type:string, position:int, locked: boolean}, <br/>&ensp;&ensp;&ensp;&ensp;{}, ...]<br/>} | status:200
+content-type: application/json  &ensp;&ensp;&ensp;&ensp; &ensp;&ensp;&ensp;&ensp;<br/>{ <br/>&ensp;&ensp; survey_id:int, <br/>&ensp;&ensp; question_array: [<br/>&ensp;&ensp;&ensp;&ensp;{question_id:int, content: string, question_type:string, position:int, locked: boolean}, <br/>&ensp;&ensp;&ensp;&ensp;{}, ...<br/>&ensp; &ensp;]<br/>} | status:200
 
 ***
 
