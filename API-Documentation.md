@@ -1,6 +1,9 @@
 This file outlines the request details for our API.
 
-# GET
+* <h4 href="#get">'get' request for the API</h4>
+
+
+<h1 id="get">GET</h1>
 
 ## Parameters for Requests
 Parameters | Description
