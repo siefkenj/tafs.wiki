@@ -110,11 +110,14 @@ Returns name, photo and UTORid (user_id).
 
 provide in the request | expect to get back from the response
 ------------------- | ------------------
-content-type: application/json  &ensp;&ensp;&ensp;&ensp; &ensp;&ensp;&ensp;&ensp;<br/>{ <br/>&ensp;&ensp; question_array: [<br/>&ensp;&ensp;&ensp;&ensp;{<br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;question_id:int, <br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;content: string, <br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;question_type:string, <br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;position:int, <br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;locked: boolean<br/>&ensp;&ensp;&ensp;&ensp;}, <br/>&ensp;&ensp;&ensp;&ensp;{}, ...<br/>&ensp; &ensp;]<br/>} | status:200
+content-type: application/json  &ensp;&ensp;&ensp;&ensp; &ensp;&ensp;&ensp;&ensp;<br/>{ <br/>&ensp;&ensp; question_array: [<br/>&ensp;&ensp;&ensp;&ensp;{<br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;question_id:int, <br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;content: string, <br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;question_type:string, <br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;position:int, <br/>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;locked: boolean<br/>&ensp;&ensp;&ensp;&ensp;}, <br/>&ensp;&ensp;&ensp;&ensp;{}, ...<br/>&ensp; &ensp;]<br/><br/>&ensp;&ensp;survey_open:datetime, <br/>&ensp;&ensp;survey_close:datetime<br/>} | status:200
 
 ***
 
 ### Post the start and end time setting for one survey
+
+#### The url of the request:
+  * `post_info`
 
 provide in the request | expect to get back from the response
 ------------------- | -------------------
