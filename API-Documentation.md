@@ -7,7 +7,7 @@ This file outlines the request details for our API.
 
 <h1 id="get">GET</h1>
 
-<h2 href="parameters"> Parameters for Requests<h2>
+<h2 href="parameters"> Parameters for Requests</h2>
 Parameters | Description
 ------|------------
 what* | `ENUM[ user_info, questions, surveys, course_pairings, tas, survey_results]`<br /> The type of data requested .
