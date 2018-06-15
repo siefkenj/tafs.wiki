@@ -1,12 +1,13 @@
 This file outlines the request details for our API.
 
 * <a href="#get">'get' request for the API</a>
-  * <a href="#get">parameters for the request</a>
+  * <a href="#parameters">parameters for requests</a>
+  * <a href="#url">URL and return values</a>
 * <a href="#post">'post' request for the API</a>
 
 <h1 id="get">GET</h1>
 
-## Parameters for Requests
+<h2 href="parameters"> Parameters for Requests
 Parameters | Description
 ------|------------
 what* | `ENUM[ user_info, questions, surveys, course_pairings, tas, survey_results]`<br /> The type of data requested .
@@ -22,7 +23,7 @@ include_photo | `bool` (default = `false`) <br /> Include photo with user inform
 
 required for every request*
 
-## URL and Return Values
+<h2 id="url"> URL and Return Values </h2>
 
 ## Courses and Sections
 ### Get Course, Section and TA Data
