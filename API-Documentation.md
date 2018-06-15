@@ -1,7 +1,7 @@
 This file outlines the request details for our API.
 
-* <h4 href="#get">'get' request for the API</h4>
-
+* <a href="#get">'get' request for the API</a>
+* <a href="#post">'post' request for the API</a>
 
 <h1 id="get">GET</h1>
 
@@ -100,7 +100,7 @@ Returns an unordered list of questions and survey package.
 Returns name, photo and UTORid (user_id).
 
 
-# POST (In Progress)
+<h1 id="post">POST (In Progress)</h1>
 
 ## Surveys
 ***
