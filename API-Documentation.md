@@ -122,7 +122,7 @@ content-type: application/json &ensp;&ensp;&ensp;&ensp; &ensp;&ensp;&ensp;&ensp;
 
 provide in the request | expect to get back from the response
 --------------------| -------------------
-content-type: application/json <br/>  { user_id:string, name:string, photo:string} &ensp;&ensp;| status: 200
+content-type: application/json <br/>  { <br/>&ensp;&ensp;user_id:string, <br/>&ensp;&ensp;name:string, <br/>&ensp;&ensp;photo:string<br/>} &ensp;&ensp;| status: 200
 
 ## User Association (In Progress)
 
