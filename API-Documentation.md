@@ -134,7 +134,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&em
 ***
 ### Update the profs for one course
 
-&ensp; provide in the request &emsp;&emsp;&emsp;&emsp;  | expect to get back from the response
+&ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 ----------------------- | -------------------
 *** 
 ### Update the tas for one section
