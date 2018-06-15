@@ -101,7 +101,7 @@ Returns name, photo and UTORid (user_id).
 
 ## Surveys
 ***
-### Post the question choices for one survey
+### Update the question choices, start_time and end_time for one survey
 
 #### The url of this request:
   * `post_info.php?what=surveys&survey_id=<survey_id>`
