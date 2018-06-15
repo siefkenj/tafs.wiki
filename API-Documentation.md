@@ -18,7 +18,7 @@ include_photo | `bool` (default = `false`) <br /> Include photo with user inform
 
 required for every request*
 
-# URL and Return Values
+## URL and Return Values
 
 ## Courses and Sections
 ### Get Course, Section and TA Data
