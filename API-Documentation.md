@@ -4,6 +4,9 @@ This file outlines the request details for our API.
   * <a href="#parameters">parameters for requests</a>
   * <a href="#url">URL and return values</a>
 * <a href="#post">'post' request for the API</a>
+  * <a href="#surveys">Surveys</a>
+  * <a href="#user_setting">Users Settings</a>
+  * <a href="#user_association">User Association</a>
 
 <h1 id="get">GET</h1>
 
@@ -105,7 +108,7 @@ Returns name, photo and UTORid (user_id).
 
 <h1 id="post">POST (In Progress)</h1>
 
-## Surveys
+<h2 id="surveys">Surveys</h2>
 ***
 ### Update the question choices, start_time and end_time for one survey
 
@@ -121,7 +124,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 ***
 
 
-## User Setting
+<h2 id="user_setting">User Setting</h2>
 
 ***
 ### Update a particular user info
@@ -135,7 +138,7 @@ provide in the request | expect to get back from the response
 --------------------| -------------------
 content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&emsp;&emsp;name:string, <br/>&emsp;&emsp;photo:string<br/>} &emsp;&emsp;| status: 200
 
-## User Association (In Progress)
+<h2 id="user_association">User Association (In Progress)</h2>
 
 ***
 ### Update the profs for one course
