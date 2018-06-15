@@ -110,7 +110,7 @@ Returns name, photo and UTORid (user_id).
 
 provide in the request | expect to get back from the response
 ------------------- | ------------------
-content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp; question_array: [<br/>&emsp;&emsp;&emsp;&emsp;{<br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;question_id:int, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;content: string, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;question_type:string, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;position:int, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;locked: boolean<br/>&emsp;&emsp;&emsp;&emsp;}, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{}, ...<br/>&emsp;&emsp;]<br/>&emsp;&emsp;survey_open:datetime, <br/>&ensp;&ensp;survey_close:datetime<br/>} | status:200
+content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp; question_array: [<br/>&emsp;&emsp;&emsp;&emsp;{<br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;question_id:int, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;content: string, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;question_type:string, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;position:int, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;locked: boolean<br/>&emsp;&emsp;&emsp;&emsp;}, <br/>&emsp;&emsp;&emsp;&emsp;{}, ...<br/>&emsp;&emsp;]<br/>&emsp;&emsp;survey_open:datetime, <br/>&emsp;&emsp;survey_close:datetime<br/>} | status:200
 
 ***
 
