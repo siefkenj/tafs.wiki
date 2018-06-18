@@ -172,7 +172,7 @@ content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &ems
 ### Update courses for one term
 
 #### The url of the request:
-  * `post_info.php?what=course_pairing&user_id:<user_id>`
+  * `post_info.php?what=course_pairings&user_id:<user_id>`
 
 #### The body of the request:
 
@@ -184,7 +184,7 @@ content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &ems
 ### Update sections for one course 
 
 #### The url of the request:
-  * `post_info.php?what=course_pairing&user_id:<user_id>`
+  * `post_info.php?what=course_pairings&user_id:<user_id>`
 
 #### The body of the request:
 
