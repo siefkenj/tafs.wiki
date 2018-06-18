@@ -144,7 +144,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&em
 ### Update the profs for one course
 
 #### The url of the request:
-  * `post_info.php?what=course_pairing&user_id:<user_id>`
+  * `post_info.php?what=course_pairings&user_id:<user_id>`
 
 #### The body of the request:
 
@@ -154,7 +154,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&em
 ### Update the tas for one section
 
 #### The url of the request:
-  * `post_info.php?what=course_pairing&user_id:<user_id>`
+  * `post_info.php?what=course_pairings&user_id:<user_id>`
 
 #### The body of the request:
 
