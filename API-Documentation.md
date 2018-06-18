@@ -150,6 +150,9 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&em
 
 &ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 ----------------------- | -------------------
+content-type: application/json 
+{&emsp;<br/> &emsp;&emsp;course:{ <br/>
+
 *** 
 ### Update the tas for one section
 
