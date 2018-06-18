@@ -109,7 +109,9 @@ Returns name, photo and UTORid (user_id).
 <h1 id="post">POST (In Progress)</h1>
 
 <h2 id="surveys">Surveys</h2>
+
 ***
+
 ### Update the question choices, start_time and end_time for one survey
 
 #### The url of this request:
