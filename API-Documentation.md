@@ -148,7 +148,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&em
 
 #### The body of the request:
 
-&ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
+&emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 ----------------------- | -------------------
 content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &emsp;&emsp;&emsp;&emsp; course_code: string, <br/>  &emsp;&emsp;&emsp;&emsp; department_name: string, <br/>  &emsp;&emsp;&emsp;&emsp; term: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp; section: { <br/> &emsp;&emsp;&emsp;&emsp; term: string, <br/> &emsp;&emsp;&emsp;&emsp; section_code: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp;user_id: string, <br/> &emsp;&emsp; name: string <br/> } | status: 200
  
