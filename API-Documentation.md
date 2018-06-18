@@ -165,11 +165,21 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&em
 ***
 ### Update courses for one term
 
+#### The url of the request:
+  * `post_info.php?what=course_pairing&user_id:<user_id>`
+
+#### The body of the request:
+
 &ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 ----------------------- | -------------------
 
 ***
 ### Update sections for one course 
+
+#### The url of the request:
+  * `post_info.php?what=course_pairing&user_id:<user_id>`
+
+#### The body of the request:
 
 &ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  | expect to get back from the response
 ----------------------- | -------------------
