@@ -162,6 +162,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&em
 ----------------------- | -------------------
 
 <h2 id="courses_sections">Courses/Sections (In Progress)</h2>
+
 ***
 ### Update courses for one term
 
