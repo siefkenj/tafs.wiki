@@ -136,7 +136,8 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 
 provide in the request | expect to get back from the response
 --------------------| -------------------
-content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&emsp;&emsp;name:string, <br/>&emsp;&emsp;photo:string<br/>} &emsp;&emsp;| status: 200
+content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        [{ <br/>&emsp;&emsp;name:string, <br/>&emsp;&emsp;photo:string<br/>}, {}] &emsp;&emsp;|  If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful:<br/> { <br/> &emsp;&emsp; TYPE: "success", <br/> &emsp;&emsp; data: [<br/> &emsp;&emsp;&emsp;&emsp;{ TYPE: "success", data: null }, <br/>  &emsp;&emsp;&emsp;&emsp; { TYPE: "error", data: "inadequate <br/> &emsp; &emsp; &emsp; &emsp;permissions"}  <br/>  &emsp;&emsp;&emsp;&emsp; {}, {},...<br/> &emsp;&emsp;]<br/> }
+
 
 <h2 id="user_association">User Association (In Progress)</h2>
 
