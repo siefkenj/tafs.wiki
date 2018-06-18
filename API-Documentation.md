@@ -90,7 +90,7 @@ Returns an unordered list of surveys.
 ***
 
 #### Ways to call:
-  * `get_info.php?what=surveys&user_id=<user_id>&survey=<survey_id>
+  * `get_info.php?what=surveys&user_id=<user_id>&survey=<survey_id>`
 
 Returns an unordered list of questions and survey package.
 
