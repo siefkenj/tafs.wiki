@@ -142,28 +142,17 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        [{ <br/>&e
 <h2 id="user_association">User Association (In Progress)</h2>
 
 ***
-### Update the profs for one course
+### Update the profs/tas for one course/section
 
 #### The url of the request:
-  * `post_info.php?what=course_pairings&user_id:<user_id>&columns=prof`
+  * `post_info.php?what=course_pairings&user_id:<user_id>`
 
 #### The body of the request:
 
 &emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 ----------------------- | -------------------
-content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &emsp;&emsp;&emsp;&emsp; course_code: string, <br/>  &emsp;&emsp;&emsp;&emsp; department_name: string, <br/>  &emsp;&emsp;&emsp;&emsp; term: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp; section: { <br/> &emsp;&emsp;&emsp;&emsp; term: string, <br/> &emsp;&emsp;&emsp;&emsp; section_code: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp;user_id: string, <br/> &emsp;&emsp; name: string <br/> } | status: 200
- 
+content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &emsp;&emsp;&emsp;&emsp; course_code: string, <br/>  &emsp;&emsp;&emsp;&emsp; department_name: string, <br/>  &emsp;&emsp;&emsp;&emsp; term: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp; section: { <br/> &emsp;&emsp;&emsp;&emsp; term: string, <br/> &emsp;&emsp;&emsp;&emsp; section_code: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp;user_id: string, <br/> &emsp;&emsp; name: string <br/> } | If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful:<br/> { <br/> &emsp;&emsp; TYPE: "success", <br/> &emsp;&emsp; data: [<br/> &emsp;&emsp;&emsp;&emsp;{ TYPE: "success", data: null }, <br/>  &emsp;&emsp;&emsp;&emsp; { TYPE: "error", data: "inadequate <br/> &emsp; &emsp; &emsp; &emsp;permissions"}  <br/>  &emsp;&emsp;&emsp;&emsp; {}, {},...<br/> &emsp;&emsp;]<br/> }
 *** 
-### Update the tas for one section
-
-#### The url of the request:
-  * `post_info.php?what=course_pairings&user_id:<user_id>&columns=ta`
-
-#### The body of the request:
-
-&emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
------------------------ | -------------------
-content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &emsp;&emsp;&emsp;&emsp; course_code: string, <br/>  &emsp;&emsp;&emsp;&emsp; department_name: string, <br/>  &emsp;&emsp;&emsp;&emsp; term: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp; section: { <br/> &emsp;&emsp;&emsp;&emsp; term: string, <br/> &emsp;&emsp;&emsp;&emsp; section_code: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp;user_id: string, <br/> &emsp;&emsp; name: string <br/> } | status: 200
 
 
 
