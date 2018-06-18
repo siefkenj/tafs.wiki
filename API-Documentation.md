@@ -160,7 +160,7 @@ content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &ems
 
 #### The body of the request:
 
-&ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
+&emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 ----------------------- | -------------------
 
 <h2 id="courses_sections">Courses/Sections (In Progress)</h2>
@@ -173,7 +173,7 @@ content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &ems
 
 #### The body of the request:
 
-&ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
+&emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 ----------------------- | -------------------
 
 ***
@@ -184,7 +184,7 @@ content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &ems
 
 #### The body of the request:
 
-&ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  | expect to get back from the response
+&emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;  | expect to get back from the response
 ----------------------- | -------------------
 
 ***
