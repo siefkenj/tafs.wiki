@@ -156,7 +156,7 @@ content-type: application/json <br/>{&emsp;<br/> &emsp;&emsp;course:{ <br/> &ems
 ### Update the tas for one section
 
 #### The url of the request:
-  * `post_info.php?what=course_pairings&user_id:<user_id>columns=ta`
+  * `post_info.php?what=course_pairings&user_id:<user_id>&columns=ta`
 
 #### The body of the request:
 
