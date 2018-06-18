@@ -7,7 +7,7 @@ This file outlines the request details for our API.
   * <a href="#surveys">Surveys</a>
   * <a href="#user_setting">Users Settings</a>
   * <a href="#user_association">User Association</a>
-
+  * <a href="#courses_sections">Courses/Sections</a>
 <h1 id="get">GET</h1>
 
 <h2 id="parameters"> Parameters for Requests</h2>
@@ -161,7 +161,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&em
 &ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 ----------------------- | -------------------
 
-## Courses/Sections (In Progress)
+<h2 id="courses_sections">Courses/Sections (In Progress)</h2>
 ***
 ### Update courses for one term
 
