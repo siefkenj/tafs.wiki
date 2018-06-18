@@ -150,9 +150,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        { <br/>&em
 
 &ensp; provide in the request &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 ----------------------- | -------------------
-content-type: application/json 
-{&emsp;<br/> &emsp;&emsp;course:{ <br/> &emsp;&emsp;&emsp;&emsp; course_code: string, <br/>  &emsp;&emsp;&emsp;&emsp; department_name: string, <br/>  &emsp;&emsp;&emsp;&emsp; term: string <br/>
-&emsp;&emsp; }
+content-type: application/json {&emsp;<br/> &emsp;&emsp;course:{ <br/> &emsp;&emsp;&emsp;&emsp; course_code: string, <br/>  &emsp;&emsp;&emsp;&emsp; department_name: string, <br/>  &emsp;&emsp;&emsp;&emsp; term: string <br/> &emsp;&emsp; }
 
 *** 
 ### Update the tas for one section
