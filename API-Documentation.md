@@ -79,7 +79,7 @@ Returns surveys and results corresponding to TA
 ***
 
 #### Ways to call:
-  * `get_info.php?what=surveys&user_id=<user_id>&term=<term>&role=<ENUM[ta,admin,prof]>`
+  * `get_info.php?what=surveys&user_id=<user_id>&term=<term>`
 
 _term is optional._
 
