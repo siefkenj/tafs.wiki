@@ -132,7 +132,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 ### Update a particular user info
 
 #### The url of the request:
-  * `post_info.php?what=user_info&user_id:<user_id>`
+  * `post_info.php?what=user_info&user_id=<user_id>`
 
 #### The body of the request:
 
@@ -147,7 +147,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        [{ <br/>&e
 ### Update the profs/tas for one course/section
 
 #### The url of the request:
-  * `post_info.php?what=course_pairings&user_id:<user_id>`
+  * `post_info.php?what=course_pairings&user_id=<user_id>`
 
 #### The body of the request:
 
@@ -162,7 +162,7 @@ content-type: application/json <br/>[{&emsp;<br/> &emsp;&emsp;course:{ <br/> &em
 ### Update courses/sections for one term
 
 #### The url of the request:
-  * `post_info.php?what=course_pairings&user_id:<user_id>`
+  * `post_info.php?what=course_pairings&user_id=<user_id>`
 
 #### The body of the request:
 
