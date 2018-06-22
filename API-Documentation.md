@@ -158,7 +158,7 @@ content-type:application/json <br/> { <br/> &emsp; &emsp; survey_id: int, <br/> 
 content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        [{ <br/>&emsp;&emsp; user_id: string, <br/>&emsp;&emsp; name:string/null, <br/>&emsp;&emsp;photo:string/null<br/>}, {}] &emsp;&emsp;|  If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful:<br/> { <br/> &emsp;&emsp; TYPE: "success", <br/> &emsp;&emsp; data: [<br/> &emsp;&emsp;&emsp;&emsp;{ TYPE: "success", data: null }, <br/>  &emsp;&emsp;&emsp;&emsp; { TYPE: "error", data: "inadequate <br/> &emsp; &emsp; &emsp; &emsp;permissions"}  <br/>  &emsp;&emsp;&emsp;&emsp; {}, {},...(The order of the list of status<br/> &emsp; &emsp; &emsp; &emsp; will be the same order as the sent <br/> &emsp; &emsp; &emsp; &emsp;array)<br/> &emsp;&emsp;]<br/> }
 
 
-<h2 id="user_association">User Association (In Progress)</h2>
+<h2 id="user_association">User Association</h2>
 
 ***
 ### Update the profs/tas for one course/section
@@ -173,7 +173,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        [{ <br/>&e
 content-type: application/json <br/>[{&emsp;<br/> &emsp;&emsp;course:{ <br/> &emsp;&emsp;&emsp;&emsp; course_code: string, <br/>  &emsp;&emsp;&emsp;&emsp; department_name: string, <br/>  &emsp;&emsp;&emsp;&emsp; term: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp; section: { <br/> &emsp;&emsp;&emsp;&emsp; term: string, <br/> &emsp;&emsp;&emsp;&emsp; section_code: string <br/> &emsp;&emsp; }, <br/> &emsp;&emsp;user_id: string, <br/> &emsp;&emsp; name: string <br/> }, {}, ..] | If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful:<br/> { <br/> &emsp;&emsp; TYPE: "success", <br/> &emsp;&emsp; data: [<br/> &emsp;&emsp;&emsp;&emsp;{ TYPE: "success", data: null }, <br/>  &emsp;&emsp;&emsp;&emsp; { TYPE: "error", data: "inadequate <br/> &emsp; &emsp; &emsp; &emsp;permissions"}  <br/>  &emsp;&emsp;&emsp;&emsp; {}, {},...(The order of the list of status<br/> &emsp; &emsp; &emsp; &emsp; will be the same order as the sent <br/> &emsp; &emsp; &emsp; &emsp;array)<br/> &emsp;&emsp;]<br/> }
 
 
-<h2 id="courses_sections">Courses/Sections (In Progress)</h2>
+<h2 id="courses_sections">Courses/Sections</h2>
 
 ***
 ### Update courses/sections for one term
