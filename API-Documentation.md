@@ -133,7 +133,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 ### Update the user responses for one survey
 
 #### The url of this request:
-  * `post_info.php?what=surveys&survey_instance_id=<survey_instance_id>`
+  * `post_info.php?what=survey_results&survey_instance_id=<survey_instance_id>`
 
 #### The body of the request:
 
