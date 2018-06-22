@@ -126,23 +126,6 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 
 ***
 
-<h2 id="response">Survey Responses</h2>
-
-***
-
-### Update the user responses for one survey
-
-#### The url of this request:
-  * `post_info.php?what=survey_results&survey_instance_id=<survey_instance_id>`
-
-#### The body of the request:
-
-&emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp; | expect to get back from the response
-------------------- | ------------------
-content-type:application/json <br/> { <br/> &emsp; &emsp; survey_id: int, <br/> &emsp; &emsp; survey_instance_id: int, <br/> &emsp; &emsp; [ <br/> &emsp; &emsp; &emsp; &emsp;{ <br/> &emsp; &emsp;&emsp;&emsp;&emsp;&emsp; question_id: int, <br/> &emsp; &emsp; &emsp; &emsp; &emsp;  data: [a list of responses: string] <br/> &emsp; &emsp; &emsp; &emsp;}, {}, ... <br/> &emsp; &emsp; ] <br/> } | If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful:<br/> { <br/>&emsp;&emsp;TYPE:"success", <br/> &emsp;&emsp; data: null <br/>}
-
-***
-
 <h2 id="user_setting">User Setting</h2>
 
 ***
