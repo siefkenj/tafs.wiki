@@ -130,10 +130,10 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 
 ***
 
-### Update the question choices, start_time and end_time for one survey
+### Update the user responses for one survey
 
 #### The url of this request:
-  * `post_info.php?what=surveys&survey_id=<survey_id>&action=ENUM[add_or_update, delete]`
+  * `post_info.php?what=surveys&survey_instance_id=<survey_instance_id>`
 
 #### The body of the request:
 
@@ -152,7 +152,7 @@ provide in the request | expect to get back from the response
 
 #### The body of the request:
 
-provide in the request | expect to get back from the response
+&emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 --------------------| -------------------
 content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        [{ <br/>&emsp;&emsp;name:string/null, <br/>&emsp;&emsp;photo:string/null<br/>}, {}] &emsp;&emsp;|  If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful:<br/> { <br/> &emsp;&emsp; TYPE: "success", <br/> &emsp;&emsp; data: [<br/> &emsp;&emsp;&emsp;&emsp;{ TYPE: "success", data: null }, <br/>  &emsp;&emsp;&emsp;&emsp; { TYPE: "error", data: "inadequate <br/> &emsp; &emsp; &emsp; &emsp;permissions"}  <br/>  &emsp;&emsp;&emsp;&emsp; {}, {},...(The order of the list of status<br/> &emsp; &emsp; &emsp; &emsp; will be the same order as the sent <br/> &emsp; &emsp; &emsp; &emsp;array)<br/> &emsp;&emsp;]<br/> }
 
