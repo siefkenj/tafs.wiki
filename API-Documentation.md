@@ -107,7 +107,7 @@ Returns an unordered list of questions and survey package.
 Returns name, photo and UTORid (user_id).
 
 
-<h1 id="post">POST (In Progress)</h1>
+<h1 id="post">POST</h1>
 
 <h2 id="surveys">Surveys</h2>
 
