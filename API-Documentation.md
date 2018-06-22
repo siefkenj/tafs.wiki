@@ -122,7 +122,7 @@ Returns name, photo and UTORid (user_id).
 
 provide in the request | expect to get back from the response
 ------------------- | ------------------
-content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp; question_array: [<br/>&emsp;&emsp;&emsp;&emsp;{<br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;question_id:int,  <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;position:int, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;locked: boolean<br/>&emsp;&emsp;&emsp;&emsp;}, <br/>&emsp;&emsp;&emsp;&emsp;{}, ...<br/>&emsp;&emsp;]<br/>&emsp;&emsp;survey_open:datetime, <br/>&emsp;&emsp;survey_close:datetime<br/>} | If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful: is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"success", <br/> &emsp;&emsp; data: null <br/>}
+content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp; question_array: [<br/>&emsp;&emsp;&emsp;&emsp;{<br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;question_id:int,  <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;position:int, <br/>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;locked: boolean<br/>&emsp;&emsp;&emsp;&emsp;}, <br/>&emsp;&emsp;&emsp;&emsp;{}, ...<br/>&emsp;&emsp;]<br/>&emsp;&emsp;survey_open:datetime, <br/>&emsp;&emsp;survey_close:datetime<br/>} | If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful: <br/> { <br/>&emsp;&emsp;TYPE:"success", <br/> &emsp;&emsp; data: null <br/>}
 
 ***
 
@@ -139,7 +139,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 
 &emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp; | expect to get back from the response
 ------------------- | ------------------
-content-type:application/json <br/> { <br/> &emsp; &emsp; survey_id: int, <br/> &emsp; &emsp; survey_instance_id: int, <br/> &emsp; &emsp; [ <br/> &emsp; &emsp; &emsp; &emsp;{ <br/> &emsp; &emsp;&emsp;&emsp;&emsp;&emsp; question_id: int, <br/> &emsp; &emsp; &emsp; &emsp; &emsp;  data: [a list of responses: <br/> &emsp; &emsp; &emsp; &emsp; &emsp; &emsp;string] <br/> &emsp; &emsp; &emsp; &emsp;}, {}, ... <br/> &emsp; &emsp; ] <br/> } | If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful: is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"success", <br/> &emsp;&emsp; data: null <br/>}
+content-type:application/json <br/> { <br/> &emsp; &emsp; survey_id: int, <br/> &emsp; &emsp; survey_instance_id: int, <br/> &emsp; &emsp; [ <br/> &emsp; &emsp; &emsp; &emsp;{ <br/> &emsp; &emsp;&emsp;&emsp;&emsp;&emsp; question_id: int, <br/> &emsp; &emsp; &emsp; &emsp; &emsp;  data: [a list of responses: <br/> &emsp; &emsp; &emsp; &emsp; &emsp; &emsp;string] <br/> &emsp; &emsp; &emsp; &emsp;}, {}, ... <br/> &emsp; &emsp; ] <br/> } | If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful:<br/> { <br/>&emsp;&emsp;TYPE:"success", <br/> &emsp;&emsp; data: null <br/>}
 
 ***
 
