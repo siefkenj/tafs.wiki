@@ -139,7 +139,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 
 &emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;  | expect to get back from the response
 ------------------- | ------------------
-content-type:application/json <br/> { <br/> &emsp; &emsp; survey_id: int, <br/> &emsp; &emsp; survey_instance_id: int, <br/> &emsp; &emsp; [ <br/> &emsp; &emsp; &emsp; &emsp;{ <br/> &emsp; &emsp;&emsp;&emsp;&emsp;&emsp; question_id: int, <br/> &emsp; &emsp; &emsp; &emsp; &emsp;  data: [a list of responses: string] <br/> &emsp; &emsp; &emsp; &emsp;} <br/> &emsp; &emsp; ] <br/> }
+content-type:application/json <br/> { <br/> &emsp; &emsp; survey_id: int, <br/> &emsp; &emsp; survey_instance_id: int, <br/> &emsp; &emsp; [ <br/> &emsp; &emsp; &emsp; &emsp;{ <br/> &emsp; &emsp;&emsp;&emsp;&emsp;&emsp; question_id: int, <br/> &emsp; &emsp; &emsp; &emsp; &emsp;  data: [a list of responses: string] <br/> &emsp; &emsp; &emsp; &emsp;}, {}, ... <br/> &emsp; &emsp; ] <br/> }
 
 ***
 
@@ -155,7 +155,7 @@ content-type:application/json <br/> { <br/> &emsp; &emsp; survey_id: int, <br/> 
 
 &emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;   | expect to get back from the response
 --------------------| -------------------
-content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        [{ <br/>&emsp;&emsp;name:string/null, <br/>&emsp;&emsp;photo:string/null<br/>}, {}] &emsp;&emsp;|  If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful:<br/> { <br/> &emsp;&emsp; TYPE: "success", <br/> &emsp;&emsp; data: [<br/> &emsp;&emsp;&emsp;&emsp;{ TYPE: "success", data: null }, <br/>  &emsp;&emsp;&emsp;&emsp; { TYPE: "error", data: "inadequate <br/> &emsp; &emsp; &emsp; &emsp;permissions"}  <br/>  &emsp;&emsp;&emsp;&emsp; {}, {},...(The order of the list of status<br/> &emsp; &emsp; &emsp; &emsp; will be the same order as the sent <br/> &emsp; &emsp; &emsp; &emsp;array)<br/> &emsp;&emsp;]<br/> }
+content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        [{ <br/>&emsp;&emsp; user_id: string, <br/>&emsp;&emsp; name:string/null, <br/>&emsp;&emsp;photo:string/null<br/>}, {}] &emsp;&emsp;|  If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful:<br/> { <br/> &emsp;&emsp; TYPE: "success", <br/> &emsp;&emsp; data: [<br/> &emsp;&emsp;&emsp;&emsp;{ TYPE: "success", data: null }, <br/>  &emsp;&emsp;&emsp;&emsp; { TYPE: "error", data: "inadequate <br/> &emsp; &emsp; &emsp; &emsp;permissions"}  <br/>  &emsp;&emsp;&emsp;&emsp; {}, {},...(The order of the list of status<br/> &emsp; &emsp; &emsp; &emsp; will be the same order as the sent <br/> &emsp; &emsp; &emsp; &emsp;array)<br/> &emsp;&emsp;]<br/> }
 
 
 <h2 id="user_association">User Association (In Progress)</h2>
