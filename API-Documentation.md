@@ -137,7 +137,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 
 #### The body of the request:
 
-provide in the request | expect to get back from the response
+&emsp;&emsp;&emsp;&emsp; provide in the request &emsp;&emsp;&emsp;&emsp;  | expect to get back from the response
 ------------------- | ------------------
 
 ***
