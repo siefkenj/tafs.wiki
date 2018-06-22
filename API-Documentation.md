@@ -5,6 +5,7 @@ This file outlines the request details for our API.
   * <a href="#url">URL and return values</a>
 * <a href="#post">'post' request for the API</a>
   * <a href="#surveys">Surveys</a>
+  * <a href="#response">Survey Responses</a>
   * <a href="#user_setting">Users Settings</a>
   * <a href="#user_association">User Association</a>
   * <a href="#courses_sections">Courses/Sections</a>
@@ -125,6 +126,21 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp;
 
 ***
 
+<h2 id="response">Survey Responses</h2>
+
+***
+
+### Update the question choices, start_time and end_time for one survey
+
+#### The url of this request:
+  * `post_info.php?what=surveys&survey_id=<survey_id>&action=ENUM[add_or_update, delete]`
+
+#### The body of the request:
+
+provide in the request | expect to get back from the response
+------------------- | ------------------
+
+***
 
 <h2 id="user_setting">User Setting</h2>
 
