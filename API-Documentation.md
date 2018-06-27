@@ -122,7 +122,7 @@ Returns name, photo and UTORid (user_id).
 
 provide in the request | expect to get back from the response
 ------------------- | ------------------
-content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp; <br/>} | If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful: <br/> { <br/>&emsp;&emsp;TYPE:"success", <br/> &emsp;&emsp; data: null <br/>}
+content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{ <br/>&emsp;&emsp; survey_id: <survey_id>, <br/>&emsp; &emsp; dept_survey_choices: null | {}, <br/>&emsp; &emsp; course_survey_choices: null | {}, <br/> &emsp; &emsp; ta_survey_choices: null | {}, <br/> &emsp; &emsp; parent_survey: <survey_id>, <br/>&emsp; &emsp; name: string, <br/> &emsp; &emsp; term: int <br/> &emsp; &emsp; default_survey_open: datetime, <br/> &emsp; &emsp; default_survey_close: datetime <br/>} | If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; data: "<error_message>" <br/>} <br/> If the "POST" is successful: <br/> { <br/>&emsp;&emsp;TYPE:"success", <br/> &emsp;&emsp; data: null <br/>}
 
 ***
 
