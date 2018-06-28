@@ -4,7 +4,7 @@ This file outlines the request details for our API.
   * <a href="#parameters">parameters for requests</a>
   * <a href="#url">URL and return values</a>
 * <a href="#post">'post' request for the API</a>
-  * <a href="#surveys">Surveys</a>
+  * <a href="#survey_setting">Surveys</a>
   * <a href="#response">Survey Responses</a>
   * <a href="#user_setting">Users Settings</a>
   * <a href="#user_association">User Association</a>
@@ -109,7 +109,7 @@ Returns name, photo and UTORid (user_id).
 
 <h1 id="post">POST</h1>
 
-<h2 id="surveys">Surveys</h2>
+<h2 id="survey_setting">Surveys</h2>
 
 ***
 
