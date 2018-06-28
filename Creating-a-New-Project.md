@@ -19,7 +19,7 @@ Ensure webpack has been installed and saved as a dependency in your package.json
 Within your package.json file, add:
 ```
 "scripts": {
-        start: "webpack && concurrently --kill-others-on-fail \"npm run serve\" \"webpack --watch\""
+        "start": "webpack && concurrently --kill-others-on-fail \"npm run serve\" \"webpack --watch\""
     },
 ```
 This script will recompile our project and whenever a change is made. The recompiled files are located within the `dist/` directory.
@@ -57,9 +57,5 @@ Patterns are in the form:
 To compile the project:
 
 ```npm start```
-
-Within your `dist/` directory:
-
-```php -S localhost:3000```
 
 On your browser, view the project at localhost:3000
