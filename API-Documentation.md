@@ -115,7 +115,7 @@ Returns name, photo and UTORid (user_id).
 ### Update the question choices, start_time and end_time for one survey
 
 #### The url of this request:
-  * `post_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>&level=ENUM[dept, course, section]&action=ENUM[add_or_update, delete]`
+  * `post_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>&level=ENUM[dept, course, section]&action=ENUM[add_or_update, delete, branch]`
 
 #### The body of the request:
 
