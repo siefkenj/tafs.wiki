@@ -10,6 +10,8 @@ Returns survey question data. If an override token is provided, the survey data 
 # POST
 
 ## Returning Survey Responses
+
+Submit student's response for survey.
 ### Ways to call:
 * `student_survey.php?what=get_surveys&user_id=<user_id>&survey_instance_id=<survey_instance_id>`
 
@@ -31,4 +33,17 @@ Returns survey question data. If an override token is provided, the survey data 
 }
 ```
 
-Submit student's response for survey.
+If it is a 500 or 404 error:
+```
+{ 
+    TYPE:"error", 
+    data: "<error_message>" 
+} 
+```
+
+If the "POST" is successful:
+```
+{ 
+   TYPE: "success"
+}
+```
