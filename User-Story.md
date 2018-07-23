@@ -8,6 +8,9 @@
 * <h4 href="#student">Student</h4>
 
 <h2 id="admin">1. Administrator:</h2>
+As an administrator, I want to setup user data for to start setting master surveys.
+- start of term
+  - load course association data
 
 <h2 id="instructor">2. Instructor:</h2>
 
