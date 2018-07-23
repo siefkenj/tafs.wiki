@@ -2,10 +2,10 @@
 
 ### direction link:
 
-<h4 href="#admin">Administrator</h4>
-<h4 href="#instructor">Instructor</h4>
-<h4 href="#ta">TA</h4>
-<h4 href="#student">Student</h4>
+* <h4 href="#admin">Administrator</h4>
+* <h4 href="#instructor">Instructor</h4>
+* <h4 href="#ta">TA</h4>
+* <h4 href="#student">Student</h4>
 
 <h2 id="admin">1. Administrator:</h2>
 
