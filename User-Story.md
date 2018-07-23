@@ -1,10 +1,16 @@
 ## <b>This page contains instructions about how to use this website for different roles</b>
 
+### direction link:
 
-## 1. Administrator:
+<h4 href="#admin">Administrator</h4>
+<h4 href="#instructor">Instructor</h4>
+<h4 href="#ta">TA</h4>
+<h4 href="#student">Student</h4>
 
-## 2. Instructor:
+<h2 id="admin">1. Administrator:</h2>
 
-## 3. TA:
+<h2 id="instructor">2. Instructor:</h2>
 
-## 4. Student:
+<h2 id="ta">3. TA:</h2>
+
+<h2 id="student">4. Student: </h2>
