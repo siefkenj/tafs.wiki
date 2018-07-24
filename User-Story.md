@@ -51,7 +51,7 @@ After survey end-time has reached, Andrew now can view the survey results the TA
 Daniel is an instructor for CSC309, and Daniel wants to ensure that the sections and TAs assignments for his courses are correct at the beginning of the term. Additionally, Daniel wants to setup the survey for his own course.
 
 First, Daniel wants to verify TA associations
-* on default page, Look through Hands-on-Table to ensure TA assignments are correct
+* on default page, look through Hands-on-Table to ensure TA assignments are correct
   * scoll through table to correct data
   * click "edit table"
     * click any cell in the spreadsheet to replace user/section information 
@@ -118,8 +118,8 @@ After survey end-time has reached, Richard now wants to view the feedback given 
 student A is invited to do a survey to provide feedback to his TA. He receives an email including a link inside directing to the online TA feedback system. 
 
 - Ensure the correct TA is being reviewed
-  * Check Section attending
-  * Enter override token into input box if section is not correct  
+  * Check section attending and selected TA
+  * Enter override token into input box to change TA
   * Click `proceed` to start answer survey
 
 - Fill out survey
