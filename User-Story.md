@@ -105,7 +105,7 @@ Richard is the TA for LEC0101 for CSC309. Two weeks into classes, Richard wants 
 After survey end-time has reached, Richard now wants to view the feedback given by his students.
  * Click on `Results` button on the left menu bar
  * A list of Survey summary results are shown on the page for all questions with numerical results 
- * To see all text based questions
+ * To see all text-based questions
    * Click onto a specific survey summary display text/comment questions as a drop-down.
  * Click on `Allow Access` button beside each survey summary result to give professor/admin access to the results.
 
