@@ -93,6 +93,13 @@ Richard is the TA for LEC0101 for CSC309. Two weeks into classes, Richard wants 
   * beside the surveys that he setup himself, click `release` button to generate survey instance 
   * survey is released
 
+After survey end-time has reached, Richard now wants to view the feedback given by his students.
+ * Click on `Results` button on the left menu bar
+ * A list of Survey summary results are shown on the page for all questions with numerical results 
+ * To see all text based questions
+   * Click onto a specific survey summary display text/comment questions as a drop-down.
+ * Click on `Allow Access` button beside each survey summary result to give professor/admin access to the results.
+
 <h2 id="student">4. Student: </h2>
 
 student A is invited to do a survey to provide feedback to his TA. He receives an email including a link inside directing to the online TA feedback system. 
