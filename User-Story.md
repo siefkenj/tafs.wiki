@@ -94,3 +94,14 @@ Richard is the TA for LEC0101 for CSC309. Two weeks into classes, Richard wants 
   * survey is released
 
 <h2 id="student">4. Student: </h2>
+
+student A is invited to do a survey to provide feedback to his TA. He receives an email including a link inside directing to the online TA feedback system. 
+
+- Ensure the correct TA is being reviewed
+  * Check Section attending
+  * Enter override token into input box if section is not correct  
+  * Click `proceed` to start answer survey
+
+- Fill out survey
+  * Answer survey questions displayed on the page
+  * Click `submit` when finished
