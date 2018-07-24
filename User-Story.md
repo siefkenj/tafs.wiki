@@ -85,26 +85,44 @@ After survey end-time has reached, Daniel now can view the survey results of his
 
 Richard is the TA for LEC0101 for CSC309. Two weeks into classes, Richard wants to see how his students feel about him. So Richard needs to setup and sends out surveys to his students.
 
+- Login
+  * TA login
+  * Once logged in, enter TA dashboard page
+
+- TA Dashboard Page
+  * Displays:
+    * User data
+      * Edit button to edit user data
+    * Courses
+      * Displays course and section data.
+      * Display summary widget
+      * Button to view old course results
+      * Button to edit/launch surveys for current courses
+
 - Survey Setup
-  * Clicks on "Surveys" button on the left menu bar
-  * Sees Course surveys for CSC309
+  * A wrapper will be displayed around every survey and survey instance. A header will differentiate between survey and survey instance.
+    * For surveys, launch, clone, edit buttons are displayed beside survey summary.
+    * For survey instances, clone will be displayed beside survey summary.
   * Click `clone` button beside Course survey to duplicate a new survey for himself
   * Click `edit` button beside the newly created survey
-  * Set Survey Questions
-    * 6 default survey questions appears on screen
-    * Click `edit` beside a question
-    * Modal appears to allow replace current selected question with a backup question 
-    * Click `finish` to exit Modal
-    * Click up and down arrows to adjust question order
-  * Set survey release and end time
+  * Modal dialog appears to set Survey Questions
+    * 6 default survey questions appears in Modal
+    * To change question
+        * Click x beside question to remove question
+        * Question content is replaced with drop down menu which defaults to "no question".
+        * If TA wants to select a question, select question from dropdown box.
+    * To change order of question
+        * Click up and down arrows to adjust question order
+    * Set survey release and end time
     * Type into input box to manually set survey release and end time
-  * Click `finish` button at the bottom of the page to finish survey setting 
+    * Click `finish` button at the bottom of the page to finish survey setting 
 
 - Send out survey
   * Clicks on "Surveys" button on the left menu bar
   * Sees list of surveys for CSC309
-  * beside the surveys that he setup himself, click `release` button to generate survey instance 
-  * survey is released
+  * beside the surveys that he setup himself, click `release` to launch modal 
+  * Modal displays start(release date) which is a date picker and duration
+  * Click "Schedule" to release survey
 
 After survey end-time has reached, Richard now wants to view the feedback given by his students.
  * Click on `Results` button on the left menu bar
