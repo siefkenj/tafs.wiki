@@ -8,7 +8,9 @@
 * <h4 href="#student">Student</h4>
 
 <h2 id="admin">1. Administrator:</h2>
+
 #### Admin user story 1 
+
 Andrew is the administrator for the Math department. Andrew wants to setup user data at the beginning of a new semester and set up the master surveys for the Math department.
 
 First Andrew needs to load the course association data to ensure the course assignments are correct
@@ -38,6 +40,7 @@ Finally, after assuring course association data is correct, Andrew now starts ma
   * Click `finish` button at the bottom of the page to finish survey setting 
 
 #### Admin user story 2
+
 Daniel is 
 
 <h2 id="instructor">2. Instructor:</h2>
