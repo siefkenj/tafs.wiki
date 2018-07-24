@@ -8,14 +8,64 @@
 * <h4 href="#student">Student</h4>
 
 <h2 id="admin">1. Administrator:</h2>
-As an administrator, I want to setup user data for to start setting master surveys.
-- start of term
-  - load course association data
+#### Admin user story 1 
+Andrew is the administrator for the Math department. Andrew wants to setup user data at the beginning of a new semester and set up the master surveys for the Math department.
+
+First Andrew needs to load the course association data to ensure the course assignments are correct
+* on default page, click "import data" button
+  * modal with file upload button & option to download example spreadsheet 
+  * select spreadsheet file to upload
+  * data appears in Hands-on-Table
+
+Then Andrew needs to verify the data he uploaded is correct, and can update course associations manually
+* scoll through table to correct data
+  * click "edit table"
+    * click any cell in the spreadsheet to replace user/course information 
+
+Finally, after assuring course association data is correct, Andrew now starts making the first master survey for the Math Department.
+  * Clicks on "Surveys" button on the left menu bar
+  * Default master surveys appears on screen
+  * Click `clone` button beside default master survey to duplicate a new Department survey
+  * Click `edit` button beside the newly created master survey
+  * Set Survey Questions
+    * 6 default survey questions appears on screen
+    * Click `edit` beside a question
+    * Modal appears to allow replace current selected question with a backup question 
+    * Click `finish` to exit Modal
+    * Click up and down arrows to adjust question order
+  * Set survey release and end time
+    * Type into input box to manually set survey release and end time
+  * Click `finish` button at the bottom of the page to finish survey setting 
+
+#### Admin user story 2
+Daniel is 
 
 <h2 id="instructor">2. Instructor:</h2>
+Daniel is an instructor for CSC309, and Daniel wants to ensure that the sections and TAs assignments for his courses are correct at the beginning of the term. Additionally, Daniel wants to setup the survey for his own course.
 
-As an instructor, 
+First, Daniel wants to verify TA associations
+* on default page, Look through Hands-on-Table to ensure TA assignments are correct
+  * scoll through table to correct data
+  * click "edit table"
+    * click any cell in the spreadsheet to replace user/section information 
 
+Now Daniel wants to setup the survey for CSC309
+  * Clicks on "Surveys" button on the left menu bar
+  * Sees Department surveys from the Computer Science Department
+  * Click `clone` button beside default master survey to duplicate a new Master survey
+  * Click `edit` button beside the newly created master survey
+  * Set Survey Questions
+    * 6 default survey questions appears on screen
+    * Click `edit` beside a question
+    * Modal appears to allow replace current selected question with a backup question 
+    * Click `finish` to exit Modal
+    * Click up and down arrows to adjust question order
+  * Set survey release and end time
+    * Type into input box to manually set survey release and end time
+  * Click `finish` button at the bottom of the page to finish survey setting 
+
+
+* 
 <h2 id="ta">3. TA:</h2>
 
 <h2 id="student">4. Student: </h2>
