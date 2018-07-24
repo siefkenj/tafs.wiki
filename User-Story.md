@@ -69,7 +69,9 @@ Now Daniel wants to setup the survey for CSC309
 
 
 <h2 id="ta">3. TA:</h2>
+
 Richard is the TA for LEC0101 for CSC309. Two weeks into classes, Richard wants to see how his students feel about him. So Richard needs to setup and sends out surveys to his students.
+
 - Survey Setup
   * Clicks on "Surveys" button on the left menu bar
   * Sees Course surveys for CSC309
