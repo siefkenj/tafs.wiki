@@ -39,7 +39,13 @@ Finally, after assuring course association data is correct, Andrew now starts ma
     * Type into input box to manually set survey release and end time
   * Click `finish` button at the bottom of the page to finish survey setting 
 
-#### Admin user story 2
+After survey end-time has reached, Andrew now can view the survey results the TAs under Math Department for which they are given access to.
+ * Click on `Results` button on the left menu bar
+ * A list of TAs under the Math Department who have given access to Andrew are shown on the page along with their survey summary results
+ * Click on a TA to view more details of the survey results
+   * A list of Survey summary results are shown on the page for all questions with numerical results 
+   * To see all text based questions
+     * Click onto a specific survey summary to display text/comment questions as a drop-down.
 
 Daniel is 
 
