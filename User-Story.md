@@ -12,18 +12,18 @@
 Andrew is the administrator for the Math department. Andrew wants to setup user data at the beginning of a new semester and set up the master surveys for the Math department.
 
 First Andrew needs to load the course association data to ensure the course assignments are correct
-* on default page, click "import data" button
+* on default page, click `import data` button
   * modal with file upload button & option to download example spreadsheet 
   * select spreadsheet file to upload
   * data appears in Hands-on-Table
 
 Then Andrew needs to verify the data he uploaded is correct, and can update course associations manually
 * scoll through table to correct data
-  * click "edit table"
+  * click `edit table`
     * click any cell in the spreadsheet to replace user/course information 
 
 Finally, after assuring course association data is correct, Andrew now starts making the first master survey for the Math Department.
-  * Clicks on "Surveys" button on the left menu bar
+  * Clicks on `Surveys` button on the left menu bar
   * Default master surveys appears on screen
   * Click `clone` button beside default master survey to duplicate a new Department survey
   * Click `edit` button beside the newly created master survey
@@ -52,8 +52,8 @@ First, Daniel wants to verify TA associations
 Now Daniel wants to setup the survey for CSC309
   * Clicks on "Surveys" button on the left menu bar
   * Sees Department surveys from the Computer Science Department
-  * Click `clone` button beside default master survey to duplicate a new Master survey
-  * Click `edit` button beside the newly created master survey
+  * Click `clone` button beside Department survey to duplicate a new Course survey
+  * Click `edit` button beside the newly created Course survey
   * Set Survey Questions
     * 6 default survey questions appears on screen
     * Click `edit` beside a question
@@ -65,7 +65,27 @@ Now Daniel wants to setup the survey for CSC309
   * Click `finish` button at the bottom of the page to finish survey setting 
 
 
-* 
 <h2 id="ta">3. TA:</h2>
+Richard is the TA for LEC0101 for CSC309. Two weeks into classes, Richard wants to see how his students feel about him. So Richard needs to setup and sends out surveys to his students.
+- Survey Setup
+  * Clicks on "Surveys" button on the left menu bar
+  * Sees Course surveys for CSC309
+  * Click `clone` button beside Course survey to duplicate a new survey for himself
+  * Click `edit` button beside the newly created survey
+  * Set Survey Questions
+    * 6 default survey questions appears on screen
+    * Click `edit` beside a question
+    * Modal appears to allow replace current selected question with a backup question 
+    * Click `finish` to exit Modal
+    * Click up and down arrows to adjust question order
+  * Set survey release and end time
+    * Type into input box to manually set survey release and end time
+  * Click `finish` button at the bottom of the page to finish survey setting 
+
+- Send out survey
+  * Clicks on "Surveys" button on the left menu bar
+  * Sees list of surveys for CSC309
+  * beside the surveys that he setup himself, click `release` button to generate survey instance 
+  * survey is released
 
 <h2 id="student">4. Student: </h2>
