@@ -102,7 +102,8 @@ Richard is the TA for LEC0101 for CSC309. Two weeks into classes, Richard wants 
 - Survey Setup
   * A wrapper will be displayed around every survey and survey instance. A header will differentiate between survey and survey instance.
     * For surveys, launch, clone, edit buttons are displayed beside survey summary.
-    * For survey instances, clone will be displayed beside survey summary.
+    * For survey instances, clone and toggle to allow access will be displayed beside survey summary.
+  * Toggle access to authorize instructor and admin access to results.
   * Click `clone` button beside Course survey to duplicate a new survey for himself
   * Click `edit` button beside the newly created survey
   * Modal dialog appears to set Survey Questions
@@ -122,13 +123,15 @@ Richard is the TA for LEC0101 for CSC309. Two weeks into classes, Richard wants 
   * Sees list of surveys for CSC309
   * beside the surveys that he setup himself, click `release` to launch modal 
   * Modal displays start(release date) which is a date picker and duration
+  * Click allow access toggle to allow instructor and admin access to results.
   * Click "Schedule" to release survey
 
 After survey end-time has reached, Richard now wants to view the feedback given by his students.
  * Click on `Results` button on the left menu bar
- * A list of Survey summary results are shown on the page for all questions with numerical results 
+ * A list of Survey summary results are shown on the page for all questions with numerical results
+ * A download button is available to download each survey result in CSV format
  * To see all text-based questions
-   * Click onto a specific survey summary display text/comment questions as a drop-down.
+   * Click the down-arrow of a specific survey summary to display text/comment questions as a drop-down.
  * Click on `Allow Access` button beside each survey summary result to give professor/admin access to the results.
 
 <h2 id="student">4. Student: </h2>
