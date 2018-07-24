@@ -47,8 +47,6 @@ After survey end-time has reached, Andrew now can view the survey results the TA
    * To see all text based questions
      * Click onto a specific survey summary to display text/comment questions as a drop-down.
 
-Daniel is 
-
 <h2 id="instructor">2. Instructor:</h2>
 Daniel is an instructor for CSC309, and Daniel wants to ensure that the sections and TAs assignments for his courses are correct at the beginning of the term. Additionally, Daniel wants to setup the survey for his own course.
 
