@@ -14,6 +14,8 @@ As an administrator, I want to setup user data for to start setting master surve
 
 <h2 id="instructor">2. Instructor:</h2>
 
+As an instructor, 
+
 <h2 id="ta">3. TA:</h2>
 
 <h2 id="student">4. Student: </h2>
