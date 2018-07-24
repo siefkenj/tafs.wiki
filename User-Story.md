@@ -122,6 +122,12 @@ student A is invited to do a survey to provide feedback to his TA. He receives a
   * Enter override token into input box to change TA
   * Click `proceed` to start answer survey
 
+- Check if student has already filled out survey
+  * If the student has already filled out a survey for the specified survey id, the student landing page tells  
+    user they have already filled out a survey.
+    * Student can push "Retake Survey" to retake the survey for the selected TA
+    * Student can enter new override token to take another survey
+
 - Fill out survey
   * Answer survey questions displayed on the page
   * Click `submit` when finished
