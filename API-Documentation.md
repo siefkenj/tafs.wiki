@@ -128,7 +128,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{<br/>&emsp; &emsp;
 ### Allow the admin / prof to access the survey result
 
 #### The url of this request:
-  * `post_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>&viewable_by_others=0`
+  * `post_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>&viewable_by_others=true/false`
 
 #### The return value from the server
 
