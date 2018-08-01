@@ -29,15 +29,15 @@ Finally, after assuring course association data is correct, Andrew now starts ma
   * Default master surveys appears on screen
   * Click `clone` button beside default master survey to duplicate a new Department survey
   * Click `edit` button beside the newly created master survey
-  * Set Survey Questions
-    * 6 default survey questions appears on screen
-    * Click `edit` beside a question
-    * Modal appears to allow replace current selected question with a backup question 
-    * Click `finish` to exit Modal
-    * Click up and down arrows to adjust question order
-  * Set survey release and end time
-    * Type into input box to manually set survey release and end time
-  * Click `finish` button at the bottom of the page to finish survey setting 
+    * Set Survey Questions
+      * 6 default survey questions appears on screen
+      * Click `edit` beside a question
+      * Modal appears to allow replace current selected question with a backup question 
+      * Click `finish` to exit Modal
+      * Click up and down arrows to adjust question order
+    * Set survey release and end time
+      * Type into input box to manually set survey release and end time
+    * Click `finish` button at the bottom of the page to finish survey setting 
 
 After survey end-time has reached, Andrew now can view the survey results the TAs under Math Department for which they are given access to.
  * Click on `Results` button on the left menu bar
