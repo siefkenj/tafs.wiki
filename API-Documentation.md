@@ -125,6 +125,8 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{<br/>&emsp; &emsp;
 
 ***
 
+### Allow the admin / prof to access the survey result
+
 <h2 id="user_setting">User Setting</h2>
 
 ***
