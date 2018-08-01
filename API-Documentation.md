@@ -127,6 +127,14 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{<br/>&emsp; &emsp;
 
 ### Allow the admin / prof to access the survey result
 
+#### The url of this request:
+  * `post_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>&viewable_by_others=0`
+
+The return value from the server
+
+expect to get back from the response |
+----------------- |
+
 <h2 id="user_setting">User Setting</h2>
 
 ***
