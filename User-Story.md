@@ -11,7 +11,7 @@
 
 #### Admin user story 1 
 
-<font color=blue>Andrew is the administrator for the Math department. Andrew wants to setup user data at the beginning of a new semester and set up the master surveys for the Math department. </font>
+<font color=#D2691E>Andrew is the administrator for the Math department. Andrew wants to setup user data at the beginning of a new semester and set up the master surveys for the Math department. </font>
 
 First Andrew needs to load the course association data to ensure the course assignments are correct
 * on default page, click `import data` button
