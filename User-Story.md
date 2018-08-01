@@ -61,14 +61,14 @@ Now Daniel wants to setup the survey for CSC309
   * Sees Department surveys from the Computer Science Department
   * Click `clone` button beside Department survey to duplicate a new Course survey
   * Click `edit` button beside the newly created Course survey
-  * Set Survey Questions
-    * 6 default survey questions appears on screen
-    * Click `edit` beside a question
-    * Modal appears to allow replace current selected question with a backup question 
-    * Click `finish` to exit Modal
-    * Click up and down arrows to adjust question order
-  * Set survey release and end time
-    * Type into input box to manually set survey release and end time
+    * Set Survey Questions
+      * 6 default survey questions appears on screen
+      * Click `edit` beside a question
+      * Modal appears to allow replace current selected question with a backup question 
+      * Click `finish` to exit Modal
+      * Click up and down arrows to adjust question order
+    * Set survey release and end time
+      * Type into input box to manually set survey release and end time
   * Click `finish` button at the bottom of the page to finish survey setting 
 
 After survey end-time has reached, Daniel now can view the survey results of his TAs for which they are given access to.
