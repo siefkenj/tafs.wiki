@@ -63,7 +63,7 @@ Now Daniel wants to setup the survey for CSC309
   * Click `edit` button beside the newly created Course survey
     * Set Survey Questions
       * 6 default survey questions appears on screen
-      * Click `edit` beside a question
+      * Click &otimes; beside a question
       * Modal appears to allow replace current selected question with a backup question 
       * Click `finish` to exit Modal
       * Click up and down arrows to adjust question order
