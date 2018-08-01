@@ -33,7 +33,6 @@ Finally, after assuring course association data is correct, Andrew now starts ma
       * 6 default survey questions appears on screen
       * Click &otimes; beside a question
       * Modal appears to allow replace current selected question with a backup question 
-      * Click `finish` to exit Modal
     * Set survey release and end time
       * Type into input box to manually set survey release and end time
     * Click `finish` button at the bottom of the page to finish survey setting 
@@ -64,7 +63,6 @@ Now Daniel wants to setup the survey for CSC309
       * 6 default survey questions appears on screen
       * Click &otimes; beside a question
       * Modal appears to allow replace current selected question with a backup question 
-      * Click `finish` to exit Modal
     * Set survey release and end time
       * Type into input box to manually set survey release and end time
   * Click `finish` button at the bottom of the page to finish survey setting 
