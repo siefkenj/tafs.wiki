@@ -141,7 +141,7 @@ If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&
 ### Launch Survey (Generate Survey Instances)
 
 #### The url of this request:
-  * `post_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>`
+  * `post_info.php?what=launch_survey&user_id=<user_id>&survey_id=<survey_id>`
 
 #### The return value from the server
 
