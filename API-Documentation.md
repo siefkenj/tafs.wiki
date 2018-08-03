@@ -134,7 +134,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{<br/>&emsp; &emsp;
 
 expect to get back from the response |
 ---------------------------------|
-If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; DATA: "<error_message>" <br/>} <br/> If the "POST" is successful: <br/> { <br/>&emsp;&emsp;TYPE:"success", <br/> &emsp;&emsp; DATA: [{<br/> &emsp; &emsp; &emsp; &emsp; "viewable_by_others": true / false,  <br/>&emsp; &emsp; &emsp; &emsp; "survey_id": int </br> &emsp; &emsp; }] <br/>} |
+If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&emsp; DATA: "<error_message>" <br/>} <br/> If the "POST" is successful: <br/> { <br/>&emsp;&emsp;TYPE:"success", <br/> &emsp;&emsp; DATA: [{<br/> &emsp; &emsp; &emsp; &emsp; "viewable_by_others": bool,  <br/>&emsp; &emsp; &emsp; &emsp; "survey_id": int <br/> &emsp; &emsp; }] <br/>} |
 
 ***
 
