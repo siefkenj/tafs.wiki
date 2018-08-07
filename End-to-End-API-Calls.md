@@ -56,17 +56,17 @@ body
 
 ## Submit Survey Responses
 
-`student_survey.php?what=post_surveys&user_id=woods13&survey_instance_id=1`
+`student_survey.php`
 
 body
 ```
 {
-    "survey_instance_id":1,
-    "responses":[
-        {
-            "question_id":1,
-            "response":"Response test"
-        }
-    ]
+	"what":"post_surveys",
+	"survey_instance_id":1,
+	"user_id":"woods13",
+	"question_responses":[{
+		"question_id":1,
+		"response":"test responses"
+	}]
 }
 ```
