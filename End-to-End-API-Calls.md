@@ -10,7 +10,7 @@ Getting a list of surveys corresponding to TA.
 ### Getting list of questions and survey package
 Getting questions and survey data to be converted to survey instance
 
-`get_info.php?what=surveys&user_id=woods13&survey=100`
+`get_info.php?what=surveys&user_id=woods13&survey_id=100`
 
 ### Modify survey
 Change a selected question
@@ -32,9 +32,13 @@ body
 
 `post_info.php?what=launch_survey&user_id=woods13&survey_id=100`
 
-## View Survey Results
+## View All Available Survey Results
 
-`get_info.php?what=survey_results&user_id=woods13&surveys=[1]`
+`get_info.php?what=survey_results&user_id=butler84&target_ta=butler84`
+
+## View Results for Specific Survey Instance
+
+`get_info.php?what=survey_results&user_id=butler84&target_ta=butler84&survey_id=41`
 
 # TA View
 
@@ -57,11 +61,11 @@ body
 body
 ```
 {
-    survey_instance_id:1,
-    responses:[
+    "survey_instance_id":1,
+    "responses":[
         {
-            question_id:1,
-            response:"Response test"
+            "question_id":1,
+            "response":"Response test"
         }
     ]
 }
