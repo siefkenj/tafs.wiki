@@ -25,23 +25,19 @@ are included.
 
 Submit student's response for survey.
 ### Ways to call:
-* `student_survey.php?what=get_surveys&user_id=<user_id>&survey_instance_id=<survey_instance_id>`
+* `student_survey.php`
 
 #### The body of the request:
 
 ```
 {
-    survey_instance_id:int,
-    responses:[
-        {
-            question_id:int,
-            response:string
-        },
-        {
-            question_id:int,
-            response:string
-        }
-    ]
+	"what":"post_surveys",
+	"survey_instance_id":<survey_instance_id>,
+	"user_id":<user_id>,
+	"question_responses":[{
+		"question_id":<question_id>,
+		"response":<response as string>
+	}]
 }
 ```
 
