@@ -65,7 +65,7 @@ Returns a list of TAs. If term is not provided, TAs for all terms are returned. 
 
 #### Ways to call:
 
-  * `get_info.php?what=survey_results&user_id=<user_id>&term=<term>&target_ta=<user_id>&course=<course_code>&surveys=<survey id list>`
+  * `get_info.php?what=survey_results&user_id=<user_id>&term=<term>&target_ta=<user_id>&course=<course_code>&survey_id=<survey id list>`
 
 _term and course are optional._
 
