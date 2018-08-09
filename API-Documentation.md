@@ -6,14 +6,14 @@ This file outlines the request details for our API.
 * <a href="#post">'post' request for the API</a>
   * <a href="#survey_setting">Surveys</a>
     * <a href="#update_survey_setting">Update the question choices, start_time and end_time for one survey</a>
-    * <a href="#viewable_by_others">Allow the admin / prof to access the survey result</a>
+    * <a href="#viewable_by_others">Allow the admin/prof to access the survey result</a>
     * <a href="#launch_survey">Launch Survey</a>
   * <a href="#user_setting">Users Settings</a>
     * <a href="#update_user_info">Update a particular user info</a>
   * <a href="#user_association">User Association</a>
     * <a href="#update_user_association">Update the profs/tas for one course/section</a>
   * <a href="#courses_sections">Courses/Sections</a>
-    * <a href="#update_courses_sections">Update courses / sections for one term</a>
+    * <a href="#update_courses_sections">Update courses/sections for one term</a>
 <h1 id="get">GET</h1>
 
 <h2 id="parameters"> Parameters for Requests</h2>
@@ -131,7 +131,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{<br/>&emsp; &emsp;
 
 ***
 
-<h3 id="viewable_by_others"> Allow the admin / prof to access the survey result</h3>
+<h3 id="viewable_by_others"> Allow the admin/prof to access the survey result</h3>
 
 #### The url of this request:
   * `post_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>&viewable_by_others=true/false`
