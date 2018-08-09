@@ -5,6 +5,9 @@ This file outlines the request details for our API.
   * <a href="#url">URL and return values</a>
 * <a href="#post">'post' request for the API</a>
   * <a href="#survey_setting">Surveys</a>
+    * <a href="#update_survey_setting">Update Survey Setting</a>
+    * <a href="#viewable_by_others">Set "viewable_by_others"</a>
+    * <a href="#launch_survey">Launch Survey</a>
   * <a href="#user_setting">Users Settings</a>
   * <a href="#user_association">User Association</a>
   * <a href="#courses_sections">Courses/Sections</a>
