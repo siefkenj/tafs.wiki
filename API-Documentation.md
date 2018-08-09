@@ -11,7 +11,9 @@ This file outlines the request details for our API.
   * <a href="#user_setting">Users Settings</a>
     * <a href="#update_user_info">Update a particular user info</a>
   * <a href="#user_association">User Association</a>
+    * <a href="#update_user_association">Update the profs/tas for one course/section</a>
   * <a href="#courses_sections">Courses/Sections</a>
+    * <a href="#update_courses_sections">Update courses / sections for one term</a>
 <h1 id="get">GET</h1>
 
 <h2 id="parameters"> Parameters for Requests</h2>
@@ -158,7 +160,7 @@ If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&
 <h2 id="user_setting">User Setting</h2>
 
 ***
-### Update a particular user info
+<h3 id="update_user_info"> Update a particular user info </h3>
 
 #### The url of the request:
   * `post_info.php?what=user_info&user_id=<user_id>&action=ENUM[add_or_update, delete]`
@@ -173,7 +175,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp; <br/>        {user_list
 <h2 id="user_association">User Association</h2>
 
 ***
-### Update the profs/tas for one course/section
+<h3 id="update_user_association"> Update the profs/tas for one course/section</h3>
 
 #### The url of the request:
   * `post_info.php?what=course_pairings&user_id=<user_id>&mode=user_association&action=ENUM[add_or_update, delete]`
@@ -188,7 +190,7 @@ content-type: application/json <br/>{association_list:[{&emsp;<br/> &emsp;&emsp;
 <h2 id="courses_sections">Courses/Sections</h2>
 
 ***
-### Update courses/sections for one term
+<h3 id="update_courses_sections"> Update courses/sections for one term </h3>
 
 #### The url of the request:
   * `post_info.php?what=course_pairings&user_id=<user_id>&mode=courses_sections&action=ENUM[add_or_update, delete]`
