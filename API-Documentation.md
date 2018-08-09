@@ -115,7 +115,7 @@ Returns name, photo and UTORid (user_id).
 
 ***
 
-### Update the question choices, start_time and end_time for one survey
+<h3 id="update_survey_setting"> Update the question choices, start_time and end_time for one survey</h3>
 
 #### The url of this request:
   * `post_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>&level=ENUM[dept, course, section]&action=ENUM[add_or_update, delete, branch]`
@@ -128,7 +128,7 @@ content-type: application/json  &emsp;&emsp;&emsp;&emsp;<br/>{<br/>&emsp; &emsp;
 
 ***
 
-### Allow the admin / prof to access the survey result
+<h3 id="viewable_by_others"> Allow the admin / prof to access the survey result</h3>
 
 #### The url of this request:
   * `post_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>&viewable_by_others=true/false`
@@ -141,7 +141,7 @@ If it is a 500 or 404 error:<br/> { <br/>&emsp;&emsp;TYPE:"error", <br/> &emsp;&
 
 ***
 
-### Launch Survey (Generate Survey Instances)
+<h3 id="launch_survey"> Launch Survey (Generate Survey Instances)</h3>
 
 #### The url of this request:
   * `post_info.php?what=launch_survey&user_id=<user_id>&survey_id=<survey_id>`
