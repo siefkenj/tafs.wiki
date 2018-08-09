@@ -9,6 +9,7 @@ This file outlines the request details for our API.
     * <a href="#viewable_by_others">Allow the admin / prof to access the survey result</a>
     * <a href="#launch_survey">Launch Survey</a>
   * <a href="#user_setting">Users Settings</a>
+    * <a href="#update_user_info">Update a particular user info</a>
   * <a href="#user_association">User Association</a>
   * <a href="#courses_sections">Courses/Sections</a>
 <h1 id="get">GET</h1>
