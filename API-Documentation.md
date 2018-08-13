@@ -80,7 +80,7 @@ _Note: if user is of type TA, then target_ta can be excluded._
 Returns surveys and results corresponding to TA
 
 ## Surveys
-### Select Survey
+### Getting all surveys related to the user
 
 ***
 
@@ -91,7 +91,12 @@ _term is optional._
 
 Returns an unordered list of surveys.
 
-### Change Survey Questions
+#### Procedure in retrieving list of surveys:
+ - Get user role from database (e.g Instructor).
+ - Get all survey choice_ids from one of the three choice tables according to the user role (e.g surveys with course_survey_choice_id matching the choices_id for the choices in course_survey_choices table that belongs to the instructor).
+ - Return all surveys with the choice id in the choice column that matches their role AND all surveys with their choice column NULL and the lower level columns also NULL (e.g surveys with both course_survey_choices AND ta_survey_choices NULL are returned for any instructor).
+
+### Get Specific Survey Questions
 
 ***
 
@@ -99,6 +104,9 @@ Returns an unordered list of surveys.
   * `get_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>`
 
 Returns an unordered list of questions and survey package.
+
+
+
 
 ## Settings
 ### Getting User Data
