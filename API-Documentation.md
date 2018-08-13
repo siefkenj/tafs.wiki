@@ -93,8 +93,8 @@ Returns an unordered list of surveys.
 
 #### Procedure in retrieving list of surveys:
  - Get user role from database (e.g. Instructor).
- - Get all surveys that have choices from one of the three choice tables according to the user role (e.g. For an instructor , surveys with course_survey_choice_id matching the choices_id in course_survey_choices table that belongs to the instructor).
- - Return all surveys with the choice id in the choice column that matches their role AND all surveys with their choice column NULL and the lower level columns also NULL (e.g. surveys with both course_survey_choices AND ta_survey_choices NULL are returned for any instructor).
+ - Get all surveys that have choices from one of the three choice tables that belong to the user targeted (e.g. For instructor T, surveys with course_survey_choice_id matching the choices_id in course_survey_choices table that belongs T are returned).
+ - Return all surveys in the previous step AND all surveys with their choice column NULL and the lower level columns also NULL (e.g. surveys with both course_survey_choices AND ta_survey_choices NULL are returned for any instructor).
 
 ### Get Specific Survey Questions
 
