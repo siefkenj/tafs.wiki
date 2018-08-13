@@ -105,6 +105,10 @@ Returns an unordered list of surveys.
 
 Returns an unordered list of questions and survey package.
 
+#### Procedure in retrieving survey data:
+ - Get all choices from the department, course and ta.
+ - Retrieve the first 2 questions from Department choices, middle two from Course choices and last two from TA choices. If no questions are chosen from any level, it is overridden by the choices from the level above. `NULL` choices from department are replaced by default questions.
+ - Open and closing times of the surveys are decided on the TA level
 
 
 
