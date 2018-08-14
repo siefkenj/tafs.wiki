@@ -95,6 +95,10 @@ Returns an unordered list of surveys.
  - Get user role from database (e.g. Instructor).
  - Get all surveys that have choices from one of the three choice tables that belong to the user targeted (e.g. For instructor T, surveys with course_survey_choice_id matching the choices_id in course_survey_choices table that belongs T are returned).
  - Return all surveys in the previous step AND all surveys with their choice column NULL and the lower level columns also NULL (e.g. surveys with both course_survey_choices AND ta_survey_choices NULL are returned for any instructor).
+#### Getting survey data for each survey
+ - Get all choices from the department, course and ta.
+ - Retrieve the first 2 questions from Department choices, middle two from Course choices and last two from TA choices. If no questions are chosen from any level, it is overridden by the choices from the level above. `NULL` choices from department are replaced by default questions.
+ - Open and closing times of the surveys are decided on the TA level
 
 ### Get Specific Survey Questions
 
@@ -104,13 +108,6 @@ Returns an unordered list of surveys.
   * `get_info.php?what=surveys&user_id=<user_id>&survey_id=<survey_id>`
 
 Returns an unordered list of questions and survey package.
-
-#### Procedure in retrieving survey data:
- - Get all choices from the department, course and ta.
- - Retrieve the first 2 questions from Department choices, middle two from Course choices and last two from TA choices. If no questions are chosen from any level, it is overridden by the choices from the level above. `NULL` choices from department are replaced by default questions.
- - Open and closing times of the surveys are decided on the TA level
-
-
 
 ## Settings
 ### Getting User Data
